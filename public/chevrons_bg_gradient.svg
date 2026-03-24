@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 384 328"
+     fill="none"
+     preserveAspectRatio="xMidYMid meet">
+  <polygon points="73,8 153,205 105,320 151,320 199,205 119,8"  fill="#ff661c"/>
+  <polygon points="129,8 209,205 161,320 207,320 255,205 175,8" fill="#d41266"/>
+  <polygon points="185,8 265,205 217,320 263,320 311,205 231,8" fill="#864a9d"/>
+</svg>

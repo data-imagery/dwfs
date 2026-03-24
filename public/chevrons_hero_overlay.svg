@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 700 600"
+     fill="none"
+     preserveAspectRatio="none">
+  <!-- Left wedge: diagonal starts at top-left corner, angles match right wedge -->
+  <polygon points="0,0 152,375 58,600 0,600" fill="#151646"/>
+  <!-- Right wedge: chevron edge on left, solid fill to right edge -->
+  <polygon points="548,0 700,375 606,600 700,600 700,0" fill="#151646"/>
+</svg>
